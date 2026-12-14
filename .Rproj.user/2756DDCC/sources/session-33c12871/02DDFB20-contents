@@ -1,0 +1,16 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "R Exercise book"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: page2.qmd
+        text: Analysis
+
+format:
+  html:
+    theme: cosmo

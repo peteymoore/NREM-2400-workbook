@@ -1,0 +1,41 @@
+---
+title: "Palmer penguin demo"
+author: "Professor Pete"
+format: html
+editor: visual
+---
+
+## Using Quarto in NREM 2400
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>. This document is currently being constructed in the visual editor, so typing and formatting operate like most familiar document production tools like Word.
+
+## Using and Running Code
+
+When you click the **Render** button in the top of the editor pane a document will be generated that includes both content and the output of embedded code. You can embed code by adding a code chunk using the green +C button on the top right of the Editor pane.
+
+```{r}
+1 + 1             # text after a pound sign is a comment
+x <- 22/7         # the symbol <- is for "assignment"
+sqrt(4^2 + x^2)   # symbols that have been assigned can be recalled
+```
+
+You can also execute code one chunk at a time by clicking on the green play button on the upper right corner of the code chunk. This allows you to see whether the code chunk is working before you process the whole document.
+
+## Working with R code, packages, and data
+
+The next code chunk illustrates how we can install and load an R package, then load and process data from it. We'll use the [palmerpenguins](https://allisonhorst.github.io/palmerpenguins/index.html) package and an example plot from the corresponding example data.
+
+```{r}
+#| warning: false
+#install.packages("palmerpenguins")  # commented if already installed
+library(palmerpenguins)
+library(ggplot2)
+
+ggplot(data = penguins, aes(x = bill_length_mm, y = bill_depth_mm)) +
+  geom_point(aes(color = species, 
+                 shape = species),
+             size = 2)  +
+  scale_color_manual(values = c("darkorange","darkorchid","cyan4"))
+```
+
+Feel free to use this document as inspiration, as a template to build from, or simply as a reference.
