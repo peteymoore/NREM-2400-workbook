@@ -1,0 +1,60 @@
+[
+  {
+    "objectID": "Quarto_sample_penguins.html",
+    "href": "Quarto_sample_penguins.html",
+    "title": "Palmer penguin demo",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org. This document is currently being constructed in the visual editor, so typing and formatting operate like most familiar document production tools like Word."
+  },
+  {
+    "objectID": "Quarto_sample_penguins.html#using-quarto-in-nrem-2400",
+    "href": "Quarto_sample_penguins.html#using-quarto-in-nrem-2400",
+    "title": "Palmer penguin demo",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org. This document is currently being constructed in the visual editor, so typing and formatting operate like most familiar document production tools like Word."
+  },
+  {
+    "objectID": "Quarto_sample_penguins.html#using-and-running-code",
+    "href": "Quarto_sample_penguins.html#using-and-running-code",
+    "title": "Palmer penguin demo",
+    "section": "Using and Running Code",
+    "text": "Using and Running Code\nWhen you click the Render button in the top of the editor pane a document will be generated that includes both content and the output of embedded code. You can embed code by adding a code chunk using the green +C button on the top right of the Editor pane.\n\n1 + 1             # text after a pound sign is a comment\n\n[1] 2\n\nx &lt;- 22/7         # the symbol &lt;- is for \"assignment\"\nsqrt(4^2 + x^2)   # symbols that have been assigned can be recalled\n\n[1] 5.086998\n\n\nYou can also execute code one chunk at a time by clicking on the green play button on the upper right corner of the code chunk. This allows you to see whether the code chunk is working before you process the whole document."
+  },
+  {
+    "objectID": "Quarto_sample_penguins.html#working-with-r-code-packages-and-data",
+    "href": "Quarto_sample_penguins.html#working-with-r-code-packages-and-data",
+    "title": "Palmer penguin demo",
+    "section": "Working with R code, packages, and data",
+    "text": "Working with R code, packages, and data\nThe next code chunk illustrates how we can install and load an R package, then load and process data from it. We’ll use the palmerpenguins package and an example plot from the corresponding example data.\n\n#install.packages(\"palmerpenguins\")  # commented if already installed\nlibrary(palmerpenguins)\nlibrary(ggplot2)\n\nggplot(data = penguins, aes(x = bill_length_mm, y = bill_depth_mm)) +\n  geom_point(aes(color = species, \n                 shape = species),\n             size = 2)  +\n  scale_color_manual(values = c(\"darkorange\",\"darkorchid\",\"cyan4\"))\n\n\n\n\n\n\n\n\nFeel free to use this document as inspiration, as a template to build from, or simply as a reference."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "index",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.",
+    "crumbs": [
+      "Welcome & Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#r-exercise-book-quantitative-problem-solving-in-natural-resources",
+    "href": "index.html#r-exercise-book-quantitative-problem-solving-in-natural-resources",
+    "title": "index",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.",
+    "crumbs": [
+      "Welcome & Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#running-code",
+    "href": "index.html#running-code",
+    "title": "index",
+    "section": "Running Code",
+    "text": "Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed).",
+    "crumbs": [
+      "Welcome & Overview"
+    ]
+  }
+]
